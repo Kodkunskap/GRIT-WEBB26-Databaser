@@ -1,0 +1,39 @@
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1rem;
+    background: #f5f3ee;
+    color: #222;
+}
+
+header {
+    border-bottom: 2px solid #2f5d50;
+}
+
+main ul {
+    list-style: none;
+    padding: 0;
+}
+
+main li a {
+    display: block;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: #2f5d50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+main li a:hover,
+main li a:focus {
+    background: #234539;
+}
+
+footer {
+    margin-top: 2rem;
+    color: #666;
+    font-size: 0.9rem;
+}
