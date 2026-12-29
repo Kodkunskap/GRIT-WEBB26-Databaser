@@ -11,7 +11,7 @@ services:
     depends_on:
       - mysql
     networks:
-      - app-network2
+      - app-network
 
   mysql:
     image: mysql:8.4
@@ -28,7 +28,7 @@ services:
     ports:
       - "3306:3306"
     networks:
-      - app-network2
+      - app-network
 
   phpmyadmin:
     image: phpmyadmin:5.2
@@ -41,11 +41,11 @@ services:
     depends_on:
       - mysql
     networks:
-      - app-network2
+      - app-network
 
 volumes:
   db_data:
 
 networks:
-  app-network2:
+  app-network:
     driver: bridge
