@@ -18,7 +18,7 @@ Miljön består av tre containrar:
 | Tjänst | Image | Adress från din dator |
 | --- | --- | --- |
 | PHP + Apache | `php:8.4.27-apache` (egen build) | <http://localhost:8080> |
-| MySQL | `mysql:8.4` | `localhost:33306` |
+| MySQL | `mysql:8.4` | `localhost:3306` |
 | phpMyAdmin | `phpmyadmin:5.2` | <http://localhost:8081> |
 
 ### Förutsättningar
